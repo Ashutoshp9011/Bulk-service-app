@@ -1,0 +1,64 @@
+# ENVIRONMENT 
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# PYTHON BACKEND
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# DEPENDENCIES
+node_modules/
+
+# IDE & EDITORS
+.vscode/
+.idea/
+*.iml
+
+# EXPO / MOBILE BUILD OUTPUTS
+.expo/
+.expo-shared/
+dist/
+build/
+web-build/
+coverage/
+
+# LOGS
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# DATABASE & BACKUPS
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+
+# PRIVATE KEYS & CERTIFICATES
+*.pem
+*.key
+*.jks
+*.p8
+*.p12
+*.pfx
+*.mobileprovision
+
+# GENERATED NATIVE FOLDERS
+/mobile/ios/
+/mobile/android/
+
+# ARCHIVES
+*.zip
+*.7z
+
+# OPERATING SYSTEM FILES
+.DS_Store
+Thumbs.db
